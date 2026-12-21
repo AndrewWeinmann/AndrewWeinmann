@@ -33,5 +33,12 @@
     "desc": "I have five or more public keys",
     "body": "",
     "image": "https://my-badges.github.io/my-badges/public-keys-5.png"
+  },
+  {
+    "id": "old-issue-1",
+    "tier": 1,
+    "desc": "I closed an issue that was open for a year",
+    "body": "Issues:\n\n- <a href=\"https://github.com/AndrewWeinmann/Factorio-Modules-T4/issues/10\">#10</a>: Require Space Science w/o Space Age",
+    "image": "https://my-badges.github.io/my-badges/old-issue-1.png"
   }
 ]
